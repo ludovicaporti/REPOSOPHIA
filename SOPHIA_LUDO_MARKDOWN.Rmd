@@ -1,7 +1,13 @@
 ---
 title: "SOPHIA LUDO MARKDOWN"
-output: html_document
 date: "2026-12-10"
+output:
+  bookdown::html_document2:
+  bookdown::word_document2:
+bibliography: refs.bib
+--csl: bmj.csl
+csl: vancouver-nlm.csl
+link-citations: yes
 ---
 
 ```{r setup, include=FALSE}
